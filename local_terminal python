@@ -1,0 +1,6 @@
+# start in terminal 
+conda activate phd
+jupyter notebook
+
+# download package in terminal 
+conda install -c conda-forge geopandas cartopy
